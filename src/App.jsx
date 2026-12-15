@@ -28,6 +28,8 @@ function App() {
         distance={12}
         decay={2}
       />
+
+      <Room/>
     </Canvas>
   );
 }
