@@ -1,4 +1,6 @@
 import { Canvas } from "@react-three/fiber";
+import Room from "./components/Room";
+import Player from "./components/Player";
 
 function App() {
   return (
@@ -29,7 +31,8 @@ function App() {
         decay={2}
       />
 
-      <Room/>
+      <Room />
+      <Player />
     </Canvas>
   );
 }
