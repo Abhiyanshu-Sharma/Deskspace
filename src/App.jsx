@@ -1,6 +1,7 @@
 import { Canvas } from "@react-three/fiber";
 import Room from "./components/Room";
 import Player from "./components/Player";
+import Desk from "./components/Desk";
 
 function App() {
   return (
@@ -32,6 +33,7 @@ function App() {
       />
 
       <Room />
+      <Desk />
       <Player />
     </Canvas>
   );
