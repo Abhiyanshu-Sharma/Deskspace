@@ -1,7 +1,8 @@
 import { Canvas } from "@react-three/fiber";
 import Room from "./components/Room";
-import Player from "./components/Player";
 import Desk from "./components/Desk";
+import Bed from "./components/Bed";
+import Player from "./components/Player";
 
 function App() {
   return (
@@ -9,10 +10,8 @@ function App() {
       <color attach="background" args={["#141118"]} />
       <fog attach="fog" args={["#231a14", 6, 18]} />
 
-      {/* Warm Cafe Ambient Fill */}
       <ambientLight intensity={0.42} color="#ffd5a3" />
 
-      {/* Golden Amber Ceiling Light */}
       <pointLight
         castShadow
         position={[0, 3.82, 0]}
@@ -23,7 +22,6 @@ function App() {
         shadow-mapSize={[1024, 1024]}
       />
 
-      {/* Soft Dusk Window Spill */}
       <pointLight
         position={[0, 2.0, -6.5]}
         color="#b8c7e8"
@@ -34,6 +32,7 @@ function App() {
 
       <Room />
       <Desk />
+      <Bed />
       <Player />
     </Canvas>
   );
