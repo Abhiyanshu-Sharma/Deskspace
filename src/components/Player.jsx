@@ -65,5 +65,5 @@ export default function Player() {
     camera.position.y = 1.65;
   });
 
-  return <PointerLockControls />;
+  return <PointerLockControls pointerSpeed={0.45} />;
 }
